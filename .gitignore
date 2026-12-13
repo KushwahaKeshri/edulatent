@@ -27,3 +27,6 @@ Thumbs.db
 # Logs
 *.log
 logs/
+
+# Scratch files from debugging a browser run
+qa/debug*.mjs
