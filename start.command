@@ -5,7 +5,15 @@
 # ---------------------------------------------------------------
 cd "$(dirname "$0")" || exit 1
 
-JAR="backend/target/edutenant-0.1.0.jar"
+# The built application. Normally it sits in backend/target after ./build.sh,
+# but it also works if the jar is simply dropped next to this file.
+if [ -f "backend/target/edutenant-0.1.0.jar" ]; then
+  JAR="backend/target/edutenant-0.1.0.jar"
+elif [ -f "edutenant-0.1.0.jar" ]; then
+  JAR="edutenant-0.1.0.jar"
+else
+  JAR="backend/target/edutenant-0.1.0.jar"
+fi
 
 echo "EduTenant"
 echo "---------"
