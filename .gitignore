@@ -1,0 +1,29 @@
+# Built output
+backend/target/
+backend/src/main/resources/static/
+frontend/dist/
+frontend/node_modules/
+qa/node_modules/
+qa/shots/
+
+# The local database
+backend/data/
+data/
+
+# Secrets and local settings — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
